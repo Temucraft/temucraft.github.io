@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temucraft addons</title><link rel="stylesheet" href="style.css"></head><body>
+<header><nav><a class="brand" href="index.html">Temu<span>craft</span></a><a class="link" href="index.html">Home</a><a class="link on" href="addons.html">Addons</a><a class="link" href="https://github.com/Temucraft">GitHub</a></nav></header>
+<main>
+<h2>Built into the Temucraft client</h2>
+<p>These come with the Temucraft patch; there is nothing to install.</p>
+<div class="grid">
+<div class="card"><h3>Wardrobe</h3><p>Pick a costume from the creatures you have collected, with a turnable preview. <code>/wardrobe</code></p></div>
+<div class="card"><h3>Mission table</h3><p>Followers, missions, companions and follower dungeons. <code>/missions</code></p></div>
+<div class="card"><h3>Tank roles</h3><p>Who tanks the group, and the stand-in tank choice when nobody does.</p></div>
+<div class="card"><h3>Token preview</h3><p>Alt-click a tier token to see and try on what it buys for your class.</p></div>
+<div class="card"><h3>Spellbook tabs</h3><p>Racials, Professions, Mounts, Companions and Guild tabs, and a Train button for new spells.</p></div>
+<div class="card"><h3>Heritage</h3><p>Choose your second racial next to the character window.</p></div>
+<div class="card"><h3>Rogue disguise</h3><p>The Disguise button and menu for rogues.</p></div>
+</div>
+
+<h2>Addons</h2>
+<p>The addons the launcher offers. Install them from the launcher's Addons tab; required ones are installed and kept up to date for you.</p>
+<p><input type="search" id="q" placeholder="Search addons..."></p>
+<div id="list" class="grid"></div>
+</main>
+<footer>The list comes from <code>addons.json</code>, the same file the launcher reads.</footer>
+<script>
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var all=[];
+function show(){
+  var q=document.getElementById('q').value.toLowerCase();
+  var items=all.filter(function(a){return !q||(a.name+' '+a.description+' '+(a.category||'')).toLowerCase().indexOf(q)>=0});
+  var el=document.getElementById('list');
+  if(!all.length){el.outerHTML='<div id="list" class="empty">No addons listed yet.</div>';return}
+  el.innerHTML=items.map(function(a){var url='https://github.com/'+a.repo;
+    return '<div class="card"><h3><a href="'+esc(url)+'">'+esc(a.name)+'</a></h3><p>'+esc(a.description)+'</p>'+
+      (a.category?'<span class="tag">'+esc(a.category)+'</span>':'')+(a.required?'<span class="tag req">Required</span>':'')+'</div>'}).join('')||'<p class="empty">No addon matches.</p>';
+}
+fetch('addons.json').then(function(r){return r.json()}).then(function(d){all=(d||[]).sort(function(a,b){return (b.required?1:0)-(a.required?1:0)||a.name.localeCompare(b.name)});show()}).catch(function(){all=[];show()});
+document.getElementById('q').addEventListener('input',show);
+</script>
+</body></html>
