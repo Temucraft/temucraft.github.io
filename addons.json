@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "name": "Temucraft Journal",
+    "description": "Dungeon journal: every instance, its bosses and their loot for each difficulty. /journal",
+    "repo": "Temucraft/mod-temucraft-journal",
+    "branch": "master",
+    "path": "client/AddOns",
+    "folders": ["TemucraftJournal"],
+    "required": false,
+    "category": "Dungeons"
+  },
+  {
+    "name": "Temucraft Profession Equipment",
+    "description": "The tool and two accessories for each of your professions, kept by the server. /profgear",
+    "repo": "Temucraft/mod-temucraft-professions",
+    "branch": "master",
+    "path": "client/AddOns",
+    "folders": ["TemucraftProfGear"],
+    "required": false,
+    "category": "Professions"
+  },
+  {
+    "name": "Pet Tank",
+    "description": "Shows when your pet's tank bonuses are on: threat, regeneration, Mend Pet and Health Funnel.",
+    "repo": "Temucraft/mod-temucraft-threat",
+    "branch": "master",
+    "path": "addon",
+    "folders": ["PetTank"],
+    "required": false,
+    "category": "Classes"
+  }
+]
