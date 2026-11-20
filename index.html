@@ -1,38 +1,101 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Temucraft</title><meta name="description" content="Temucraft: a Wrath of the Lich King 3.3.5a server with content from across the expansions.">
+<title>Temucraft</title><meta name="description" content="Temucraft: a World of Warcraft 3.3.5a project for Ryan, his friends and family. Every change is public.">
 <link rel="stylesheet" href="style.css"></head><body>
 <header><nav><a class="brand" href="index.html">Temu<span>craft</span></a><a class="link on" href="index.html">Home</a><a class="link" href="addons.html">Addons</a><a class="link" href="https://github.com/Temucraft">GitHub</a></nav></header>
 <main>
 <section class="hero">
-<h1>Wrath of the Lich King, with the best of every expansion.</h1>
-<p>Temucraft is a World of Warcraft 3.3.5a server. It keeps the Wrath client and the classic world, and adds content, systems and quality of life from the expansions that came after, all built into the server and one client patch.</p>
-<a class="btn" href="#play">How to play</a><a class="btn ghost" href="addons.html">Addons</a>
+<h1>Temucraft</h1>
+<p>A World of Warcraft 3.3.5a project made for me, my friends and family to enjoy. It isn't a public server, but every change and feature is public: all the modules are below, with what each one does, and their code is on GitHub.</p>
+<a class="btn" href="#modules">The modules</a><a class="btn ghost" href="addons.html">Addons</a>
 </section>
 
-<h2>What's in it</h2>
+<h2 id="modules">Modules made for Temucraft</h2>
+<p>53 modules for <a href="https://www.azerothcore.org/">AzerothCore</a>, each in its own repository under <a href="https://github.com/Temucraft">Temucraft on GitHub</a>.</p>
+<h3 class="group">World and server</h3>
 <div class="grid">
-<div class="card"><h3>New races</h3><p>Allied and custom races on the Wrath client, each with its own racials, plus Heritage: a second racial from another race.</p></div>
-<div class="card"><h3>Dungeons and raids from later expansions</h3><p>Firelands, Throne of the Four Winds, Halls of Origination, Vortex Pinnacle, Lost City, Temple of the Jade Serpent, Mogu'shan Vaults, Siege of Orgrimmar and more, with scripted bosses.</p></div>
-<div class="card"><h3>Expeditions</h3><p>Every dungeon can be run as an expedition: tiers, lives, affixes and rich caches.</p></div>
-<div class="card"><h3>Followers</h3><p>A mission table, companions that fight beside you, and follower dungeons that fill the empty places in your group.</p></div>
-<div class="card"><h3>Classes reworked</h3><p>New spells and talents, weapon masteries, a themed racial heal for every race, and tank roles that work in any group.</p></div>
-<div class="card"><h3>Professions</h3><p>Profession stats, knowledge, specializations, quality and profession gear, plus perks for every profession.</p></div>
-<div class="card"><h3>Gear and looks</h3><p>Reforging, item upgrades, set bonuses for old sets, a wardrobe of creature costumes and transmog.</p></div>
-<div class="card"><h3>Playing your way</h3><p>Leveling challenges like Hardcore and Explorer's Contract, PvP experience while leveling, account-wide collections and Legacy perks.</p></div>
-<div class="card"><h3>Quality of life</h3><p>Area loot, a pocket courier for your bank and mail, auto-learned spells, dungeon checkpoints, a dungeon journal and more.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft">mod-temucraft</a></h3><p>SQL and settings that apply on top of the AzerothCore data for the Temucraft realm.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-world">mod-temucraft-world</a></h3><p>World data for the extra maps (from the Crazy repack and WoW Forever client files): the dungeons and raids get their creatures, objects and loot from here.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-lostlands">mod-temucraft-lostlands</a></h3><p>The Lost Lands: extra creatures, objects, items and quests for the new maps (Karazhan Crypt, Gilneas City, Hateforge Quarry and more) and across Eastern Kingdoms and Kalimdor.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-zone-access">mod-temucraft-zone-access</a></h3><p>Closes areas, zones and maps above a chosen &quot;expansion&quot;, moves anyone found there to a set spot, and keeps everyone off maps the server has no data for.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-creatures">mod-temucraft-creatures</a></h3><p>Makes quest givers, quest targets, elites and rares a little bigger, so they stand out.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-day-cycle">mod-temucraft-day-cycle</a></h3><p>A faster day and night (a few hours instead of 24), so everyone sees every time of day. Only the sky changes; calendars and resets keep real time.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-events">mod-temucraft-events</a></h3><p>Every few days elemental rifts open in four zones; killing invaders raises the stage until each zone&#x27;s lord comes through.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-client-version">mod-temucraft-client-version</a></h3><p>Gives the Temucraft client its own version, shown on the login screen and checked by the server, and builds the Temucraft windows into the client.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-spellbook">mod-temucraft-spellbook</a></h3><p>Extra spellbook tabs (Racials, Professions, Mounts, Companions, Guild) and a line in spell tooltips saying what each spell is.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-journal">mod-temucraft-journal</a></h3><p>A dungeon journal: every dungeon and raid, its bosses and their loot, written by the server so custom bosses are in it.</p></div>
+</div>
+<h3 class="group">Dungeons, raids and group content</h3>
+<div class="grid">
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-firelands">mod-temucraft-firelands</a></h3><p>Boss and trash scripts for Firelands, ported from the Cataclysm Preservation Project.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-throne-of-the-four-winds">mod-temucraft-throne-of-the-four-winds</a></h3><p>Boss scripts for Throne of the Four Winds (Conclave of Wind, Al&#x27;Akir).</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-halls-of-origination">mod-temucraft-halls-of-origination</a></h3><p>Boss and trash scripts for Halls of Origination.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-vortex-pinnacle">mod-temucraft-vortex-pinnacle</a></h3><p>Boss scripts and the wind slipstreams for The Vortex Pinnacle.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-lost-city">mod-temucraft-lost-city</a></h3><p>Boss scripts for Lost City of the Tol&#x27;vir.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-well-of-eternity">mod-temucraft-well-of-eternity</a></h3><p>The Well of Eternity instance script (doors and encounter states); its bosses have no scripts yet.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-temple-of-the-jade-serpent">mod-temucraft-temple-of-the-jade-serpent</a></h3><p>Boss and trash scripts for Temple of the Jade Serpent, ported from LegionCore.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-mogushan-vaults">mod-temucraft-mogushan-vaults</a></h3><p>Boss and trash scripts for Mogu&#x27;shan Vaults, ported from LegionCore.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-siege-of-orgrimmar">mod-temucraft-siege-of-orgrimmar</a></h3><p>All fourteen Siege of Orgrimmar encounters, ported from LegionCore.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-expeditions">mod-temucraft-expeditions</a></h3><p>Talk to the Expedition Master, pick any dungeon and a tier, and your party gets its own scaled version of it: lives, weekly affixes and a cache at the end.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-scenarios">mod-temucraft-scenarios</a></h3><p>Mists of Pandaria scenarios as short scripted instances for 1 to 3 players (Unga Ingoo).</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-checkpoints">mod-temucraft-checkpoints</a></h3><p>Killing a boss gives the whole group a new respawn point inside the dungeon, instead of the graveyard outside.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-followers">mod-temucraft-followers</a></h3><p>The mission table (collect followers and send them on missions), companions that fight beside you, and followers that fill empty places in a dungeon group.</p></div>
+</div>
+<h3 class="group">Classes and races</h3>
+<div class="grid">
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-classes">mod-temucraft-classes</a></h3><p>New talents and their scripts, new racials, and reagents as a player&#x27;s choice.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-class-tweaks">mod-temucraft-class-tweaks</a></h3><p>Class changes that need no client data: spell and item tweaks, and spec reworks like Affliction feeding the group and bleeds keeping Slice and Dice up.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-new-spells">mod-temucraft-new-spells</a></h3><p>New spells with client data, such as &quot;Steady&quot; crowd control that damage doesn&#x27;t break.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-racials">mod-temucraft-racials</a></h3><p>Every racial at its best and usable more often, plus heritage: a second racial from another race.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-threat">mod-temucraft-threat</a></h3><p>Threat for tanks, healers and pets: tank specs hold threat better, groups agree who tanks, and pets can tank.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-revives">mod-temucraft-revives</a></h3><p>Everyone can revive others out of combat, and combat revives in instances share the group&#x27;s charges.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-ranged-autoattack">mod-temucraft-ranged-autoattack</a></h3><p>Right-click shooting for every class and every ranged weapon, like the hunter&#x27;s Auto Shot.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-rogue-disguise">mod-temucraft-rogue-disguise</a></h3><p>Rogues can disguise themselves as other humanoids and walk among them until they give themselves away.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-auto-learn">mod-temucraft-auto-learn</a></h3><p>Learn new class spells without going back to a trainer, if you turn it on.</p></div>
+</div>
+<h3 class="group">Characters and accounts</h3>
+<div class="grid">
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-account-wide">mod-temucraft-account-wide</a></h3><p>Reputation, mounts, pets, recipes, flight paths and titles shared by all your characters, and your game settings, key bindings and macros shared between your accounts.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-challenges">mod-temucraft-challenges</a></h3><p>Optional ways to level, like Hardcore and Explorer&#x27;s Contract, taken at level 1 and kept.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-legacy">mod-temucraft-legacy</a></h3><p>Account-wide Legacy points from milestones, spent on small perks for each character.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-starting-zone">mod-temucraft-starting-zone</a></h3><p>Begin in any race&#x27;s starting zone of your faction.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-first-mount">mod-temucraft-first-mount</a></h3><p>Your first mount as a quest: ride a borrowed mount to the vendor and pick your own.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-pvp">mod-temucraft-pvp</a></h3><p>Experience from honorable kills and battlegrounds while leveling, with extra marks for close games.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-titles">mod-temucraft-titles</a></h3><p>A list of titles from every expansion for game masters to hand out; none are in the game yet.</p></div>
+</div>
+<h3 class="group">Professions, gear and looks</h3>
+<div class="grid">
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-professions">mod-temucraft-professions</a></h3><p>Later-expansion profession systems (stats, knowledge, specializations, quality, profession gear) and a perk for every profession.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-gear">mod-temucraft-gear</a></h3><p>Reforging and item upgrades at two NPCs.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-set-bonuses">mod-temucraft-set-bonuses</a></h3><p>Extra bonuses for old item sets that fit where they come from.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-costumes">mod-temucraft-costumes</a></h3><p>Wear the look of a creature, only ones whose model has every animation a player needs.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-dungeon-tokens">mod-temucraft-dungeon-tokens</a></h3><p>Dungeon currencies for gear and looks, spent at the Token Quartermaster.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-merchants">mod-temucraft-merchants</a></h3><p>Two supply factions with daily crafting writs, supply crates and their own rewards.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-camping">mod-temucraft-camping</a></h3><p>Profession-made camp features set down by a campfire, each giving a small benefit while you sit nearby.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-shop">mod-temucraft-shop</a></h3><p>The Temucraft Token, a currency earned in game and spent with the Temucraft Curator.</p></div>
+</div>
+<h3 class="group">Everyday</h3>
+<div class="grid">
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-aoe-loot">mod-temucraft-aoe-loot</a></h3><p>Open one corpse and loot the ones around it too.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-courier">mod-temucraft-courier</a></h3><p>Call a pocket courier for your bank and mailbox anywhere.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-travel">mod-temucraft-travel</a></h3><p>Repair kits, a sleeping bag for a little bonus experience, and a hearthstone cooldown of your choice.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-guild-perks">mod-temucraft-guild-perks</a></h3><p>The guild perks guilds had when they had levels, which guilds can switch on or off.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-housing">mod-temucraft-housing</a></h3><p>Guild houses in quiet corners of the world, bought by the guild master.</p></div>
+<div class="card"><h3><a href="https://github.com/Temucraft/mod-temucraft-library">mod-temucraft-library</a></h3><p>40 lost books to find around the old world, with rewards from the librarians.</p></div>
 </div>
 
-<h2 id="play">How to play</h2>
-<ol class="steps">
-<li>Have a World of Warcraft 3.3.5a (build 12340) client.</li>
-<li>Get the Temucraft launcher. It installs the Temucraft patches and addons, keeps them up to date and starts the game.</li>
-<li>Create an account, log in through the launcher and pick a realm.</li>
-</ol>
-<p>Only the Temucraft client can play: the server checks for the Temucraft patch when you log in, and the launcher keeps it current.</p>
+<h2>Modules by Ryan (TheSCREWEDSoftware)</h2>
+<div class="grid">
+<div class="card"><h3><a href="https://github.com/TheSCREWEDSoftware/mod-dynamic-scaling">mod-dynamic-scaling</a></h3><p>Scaling in one module: in dungeons and raids players get stronger (or creatures weaker) for missing players, and in the open world each player can have creatures trail behind their level.</p></div>
+<div class="card"><h3><a href="https://github.com/TheSCREWEDSoftware/mod-combo-points">mod-combo-points</a></h3><p>What happens to a rogue&#x27;s or cat druid&#x27;s combo points when they change target, and when they are forgotten.</p></div>
+<div class="card"><h3><a href="https://github.com/TheSCREWEDSoftware/mod-ryans-debug">mod-ryans-debug</a></h3><p>Debug commands for building the server: ready-to-paste positions, and finding creatures and objects spawned under the map.</p></div>
+</div>
 
-<h2>Open source</h2>
-<p>Temucraft runs on <a href="https://www.azerothcore.org/">AzerothCore</a>. Its modules are on <a href="https://github.com/Temucraft">GitHub</a>.</p>
+<h2>Other modules it uses</h2>
+<p>Made by others and kept as forks under Temucraft: <a href="https://github.com/Temucraft/mod-playerbots">mod-playerbots</a>, <a href="https://github.com/Temucraft/mod-individual-progression">mod-individual-progression</a>, <a href="https://github.com/Temucraft/mod-transmog">mod-transmog</a> and <a href="https://github.com/Temucraft/mod-worgoblin-high-elf">mod-worgoblin-high-elf</a>. Thanks to their authors.</p>
+
+<h2 id="play">Playing</h2>
+<p>If you're one of us, Ryan gives you the Temucraft launcher, its server file and your own login. The launcher installs the game and the Temucraft files, keeps them up to date and starts the game.</p>
 </main>
 <footer>Temucraft is a fan project and is not affiliated with Blizzard Entertainment. World of Warcraft is a trademark of Blizzard Entertainment, Inc.</footer>
 </body></html>

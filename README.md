@@ -1,6 +1,6 @@
 # temucraft.github.io
 
-The Temucraft website: what Temucraft is, how to play, and the addon list.
+The Temucraft website: what Temucraft is (a project for Ryan, his friends and family, with every change public), every module it uses and what it does, and the addon list.
 
 - `index.html`: the home page.
 - `addons.html`: the addons built into the Temucraft client, and the launcher's addon list read from `addons.json`.
