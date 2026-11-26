@@ -1,1 +1,1778 @@
-[]
+[
+  {
+    "name": "Leatrix Plus",
+    "description": "Over 100 quality-of-life options (Leatrix Plus 1.15.166 for 3.3.5). Needs !TemucraftCompat, which comes with \"Install the addons the server needs\". /ltp",
+    "repo": "Temucraft/Leatrix_Plus-Temucraft",
+    "branch": "main",
+    "folders": [
+      "Leatrix_Plus"
+    ],
+    "required": false,
+    "category": "Interface",
+    "recommended": true,
+    "temucraft": true
+  },
+  {
+    "name": "Leatrix Maps",
+    "description": "A better world map: zoom, icons, unexplored areas, dungeon maps, levels and icons of the Temucraft zones (Leatrix Maps 1.15.166 for 3.3.5). Needs !TemucraftCompat, which comes with \"Install the addons the server needs\". /ltm",
+    "repo": "Temucraft/Leatrix_Maps-Temucraft",
+    "branch": "main",
+    "folders": [
+      "Leatrix_Maps"
+    ],
+    "required": false,
+    "category": "Maps",
+    "recommended": true,
+    "temucraft": true
+  },
+  {
+    "name": "Leatrix Sounds",
+    "description": "Browse and play the game's sounds and music (Leatrix Sounds 1.15.166 for 3.3.5). Needs !TemucraftCompat, which comes with \"Install the addons the server needs\". /lts",
+    "repo": "Temucraft/Leatrix_Sounds-Temucraft",
+    "branch": "main",
+    "folders": [
+      "Leatrix_Sounds"
+    ],
+    "required": false,
+    "category": "Interface",
+    "temucraft": true
+  },
+  {
+    "name": "Questie",
+    "description": "Quests on the map and minimap, objectives in tooltips. Follows the server live (mod-questie-bridge).",
+    "repo": "Temucraft/Questie",
+    "branch": "335",
+    "folders": [],
+    "required": false,
+    "category": "Quests",
+    "recommended": true,
+    "temucraft": true
+  },
+  {
+    "name": "DragonUI",
+    "description": "The Dragonflight (retail) look: unit frames, action bars, minimap, cast bars. Settings with /dragonui.",
+    "repo": "NeticSoul/DragonUI",
+    "branch": "main",
+    "folders": [
+      "DragonUI",
+      "DragonUI_Options"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "ElvUI",
+    "description": "A full replacement for the whole interface, clean and very adjustable (the 3.3.5a backport).",
+    "repo": "ElvUI-WotLK/ElvUI",
+    "branch": "master",
+    "folders": [
+      "ElvUI",
+      "ElvUI_OptionsUI"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "DragonflightUI (frames)",
+    "description": "Only the retail-style cast bar, chat and unit frames. Settings with /df.",
+    "repo": "yuritsuki/WoW-DragonflightUI",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "Immersion",
+    "description": "Quest and gossip windows like retail: the NPC talks, you read, then pick.",
+    "repo": "s0h2x/Immersion-WotLK",
+    "branch": "master",
+    "folders": [
+      "Immersion"
+    ],
+    "required": false,
+    "category": "Quests"
+  },
+  {
+    "name": "Zygor Guides Viewer Remaster",
+    "description": "Step-by-step leveling guides in a window.",
+    "repo": "ErebusAres/ZygorGuidesRemaster-3.3.5a_WOTLK",
+    "branch": "main",
+    "folders": [
+      "ZygorGuidesViewerRM"
+    ],
+    "required": false,
+    "category": "Quests"
+  },
+  {
+    "name": "Profession Capper",
+    "description": "Shows how to level each profession to its cap.",
+    "repo": "SamuelLira99/Profession-Capper",
+    "branch": "master",
+    "folders": [],
+    "required": false,
+    "category": "Professions"
+  },
+  {
+    "name": "SwingTimer",
+    "description": "A bar for your melee swing timer.",
+    "repo": "GetParanoid/335_Addons",
+    "branch": "main",
+    "folders": [
+      "SwingTimer"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "Looty",
+    "description": "Master loot and group loot rolls, tracked live.",
+    "repo": "ravelaso/Looty",
+    "branch": "master",
+    "folders": [],
+    "required": false,
+    "category": "Groups"
+  },
+  {
+    "name": "HideMuteErrors",
+    "description": "Hides the red error text and its voice (\"Not enough mana\").",
+    "repo": "thierbig/HideMuteErrors",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "CleanBot",
+    "description": "A clean window to manage Playerbots.",
+    "repo": "bennybroseph/CleanBot",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Groups"
+  },
+  {
+    "name": "Carbonite (Custom Waypoints)",
+    "description": "Carbonite map and GPS with its own waypoints and routes.",
+    "repo": "dimgatz98/Carbonite-WotLK-CustomWaypoints-Edition",
+    "branch": "master",
+    "folders": [
+      "Carbonite",
+      "CarboniteItems",
+      "CarboniteNodes",
+      "CarboniteTransfer"
+    ],
+    "required": false,
+    "category": "Maps"
+  },
+  {
+    "name": "RollFor",
+    "description": "Manages rolling for items in a group.",
+    "repo": "thezephyrsong/RollFor-WotLK",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Groups"
+  },
+  {
+    "name": "DialogUI",
+    "description": "Quest, gossip and book windows as an immersive dialog.",
+    "repo": "Jslquintero/DialogUI",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Quests"
+  },
+  {
+    "name": "Cell",
+    "description": "Friendly, clean raid frames (Grid / VuhDo style).",
+    "repo": "NoM0Re/Cell-WotLK",
+    "branch": "main",
+    "folders": [
+      "Cell"
+    ],
+    "required": false,
+    "category": "Groups"
+  },
+  {
+    "name": "ConsolePort LK Enhanced",
+    "description": "Play with a controller.",
+    "repo": "SuttonX/ConsolePortLK-Enhanced",
+    "branch": "master",
+    "folders": [
+      "ConsolePort",
+      "ConsolePortAdvanced",
+      "ConsolePortBar",
+      "ConsolePortHelp",
+      "ConsolePortKeyboard",
+      "ConsolePortLoader",
+      "ConsolePortUI_Loot",
+      "ConsolePortUI_Menu"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "AutoShop",
+    "description": "Buys your reagents and supplies from vendors by itself.",
+    "repo": "fondlez/AutoShop",
+    "branch": "master",
+    "folders": [
+      "AutoShop"
+    ],
+    "required": false,
+    "category": "Everyday"
+  },
+  {
+    "name": "Skom's Proc Glow",
+    "description": "Action buttons glow when a proc is worth pressing.",
+    "repo": "Ahmedrn/SkomsProcGlow",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "DragonUI AddOnSkins",
+    "description": "Retail-style skins for popular addons (needs DragonUI).",
+    "repo": "PentSec/DragonUI_AddOnSkins",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "ArenaLFG",
+    "description": "Find arena partners without scrolling chat.",
+    "repo": "Ahmedrn/ArenaLFG",
+    "branch": "master",
+    "folders": [],
+    "required": false,
+    "category": "PvP"
+  },
+  {
+    "name": "LuaBugViewer",
+    "description": "Catches Lua errors and shows them in a window.",
+    "repo": "GetParanoid/335_Addons",
+    "branch": "main",
+    "folders": [
+      "LuaBugViewer"
+    ],
+    "required": false,
+    "category": "Development",
+    "default": true
+  },
+  {
+    "name": "Skom's Plate Buffs",
+    "description": "Enemy auras on nameplates, laid out your way.",
+    "repo": "Ahmedrn/SkomsPlateBuffs",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "RaidMasterSuite",
+    "description": "Soft/hard reserves, +1 tracking, master loot, DKP.",
+    "repo": "advocaite/RaidMasterSuite",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Groups"
+  },
+  {
+    "name": "Binder Enhanced",
+    "description": "Key binding and loadout manager per spec.",
+    "repo": "Angel0uss/Binder_Enhanced",
+    "branch": "main",
+    "folders": [
+      "Binder_Enhanced"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "WhatCanICraft",
+    "description": "Lists every recipe you can craft with what you carry or bank.",
+    "repo": "GetParanoid/335_Addons",
+    "branch": "main",
+    "folders": [
+      "WhatCanICraft"
+    ],
+    "required": false,
+    "category": "Professions"
+  },
+  {
+    "name": "Skom's Advanced Interface Options",
+    "description": "The client's hidden settings in one window.",
+    "repo": "Ahmedrn/SkomsAdvancedInterfaceOptions",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "Raid Tactics Guide",
+    "description": "Boss tactics, abilities and loot for Wrath raids.",
+    "repo": "MayorFrost/RaidTacticsGuide",
+    "branch": "main",
+    "folders": [
+      "RaidTacticsGuide"
+    ],
+    "required": false,
+    "category": "Dungeons"
+  },
+  {
+    "name": "DiabolicUI",
+    "description": "The interface of Diablo III.",
+    "repo": "apt-get-update/DiabolicUI",
+    "branch": "master",
+    "folders": [],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "FrameSort",
+    "description": "Sort and arrange party and raid frames.",
+    "repo": "Verubato/framesort",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Groups",
+    "path": "src"
+  },
+  {
+    "name": "OutOfMana",
+    "description": "Tells your group when you run low on mana.",
+    "repo": "GetParanoid/335_Addons",
+    "branch": "main",
+    "folders": [
+      "OutOfMana"
+    ],
+    "required": false,
+    "category": "Groups"
+  },
+  {
+    "name": "Buff Me",
+    "description": "Buff management in one place.",
+    "repo": "Stradios/BuffMe",
+    "branch": "main",
+    "folders": [
+      "BuffMe"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "SetupSwap",
+    "description": "Save and swap whole setups: addons, layout, bars.",
+    "repo": "SuttonX/SetupSwap",
+    "branch": "main",
+    "folders": [
+      "!SetupSwapLoader",
+      "SetupSwap"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "HomeCheck",
+    "description": "Raid cooldown tracker.",
+    "repo": "evrim44/HomeCheck_KratosX_Edition-For-all-wotlk-3.3.5a-servers",
+    "branch": "main",
+    "folders": [
+      "HomeCheck"
+    ],
+    "required": false,
+    "category": "Groups"
+  },
+  {
+    "name": "Simple Craft Cost",
+    "description": "Material cost of recipes from Auctionator prices.",
+    "repo": "zimbabd/SimpleCraftCost",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Professions"
+  },
+  {
+    "name": "Skom's Arena Stats",
+    "description": "Every arena game recorded, across your characters.",
+    "repo": "Ahmedrn/SkomsArenaStats",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "PvP"
+  },
+  {
+    "name": "AntiAFKSpam",
+    "description": "Stops AFK and auto-reply spam.",
+    "repo": "mrgoo/AntiAFKSpam",
+    "branch": "main",
+    "folders": [
+      "AntiAFKSpam"
+    ],
+    "required": false,
+    "category": "Chat"
+  },
+  {
+    "name": "Skom's Healer CC",
+    "description": "Big warning when your healer is crowd controlled.",
+    "repo": "Ahmedrn/SkomsHealerCC",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "PvP"
+  },
+  {
+    "name": "ItemTracker",
+    "description": "Bars that track items you choose.",
+    "repo": "v0v3s/item-tracker",
+    "branch": "main",
+    "folders": [
+      "ItemTracker"
+    ],
+    "required": false,
+    "category": "Everyday"
+  },
+  {
+    "name": "ShardCount",
+    "description": "Counts your soul shards.",
+    "repo": "Edwin-isme/ShardCount",
+    "branch": "main",
+    "folders": [
+      "ShardCount"
+    ],
+    "required": false,
+    "category": "Everyday"
+  },
+  {
+    "name": "Auctionator Remastered",
+    "description": "Auction house prices, history charts, deals and shopping lists.",
+    "repo": "andreash-dev/Auctionator-Remastered-WotLK",
+    "branch": "main",
+    "folders": [
+      "AuctionatorRemastered",
+      "AuctionatorRemastered_Startup"
+    ],
+    "required": false,
+    "category": "Auction"
+  },
+  {
+    "name": "Quintessence",
+    "description": "Macros that rewrite themselves with the game state.",
+    "repo": "ishikaruDev/Quintessence",
+    "branch": "main",
+    "folders": [
+      "Quintessence"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "SmartTravel",
+    "description": "One travel button for every class and place.",
+    "repo": "SuttonX/SmartTravel",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Everyday"
+  },
+  {
+    "name": "SmartMount",
+    "description": "Picks the right mount from one button.",
+    "repo": "Stradios/SmartMount",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Everyday"
+  },
+  {
+    "name": "Classfix",
+    "description": "Custom class colours (gold paladins).",
+    "repo": "SuttonX/Classfix",
+    "branch": "main",
+    "folders": [
+      "!Classfix"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "Skom's Profile Sync",
+    "description": "Copy one character's bars, binds and settings to your alts.",
+    "repo": "Ahmedrn/SkomsProfileSync",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "ChatInputHistory",
+    "description": "Up/Down arrows go through what you typed in chat.",
+    "repo": "mrgoo/ChatInputHistory",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Chat"
+  },
+  {
+    "name": "Locksmith",
+    "description": "Lockpicking shortcuts for rogues.",
+    "repo": "SuttonX/Locksmith",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Everyday"
+  },
+  {
+    "name": "Bagnon",
+    "description": "All your bags in one window.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Bagnon",
+      "Bagnon_Config",
+      "Bagnon_GuildBank",
+      "Bagnon_Tooltips"
+    ],
+    "required": false,
+    "category": "Bags",
+    "recommended": true
+  },
+  {
+    "name": "Atlas",
+    "description": "Maps of dungeons and raids.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Atlas",
+      "Atlas_Battlegrounds",
+      "Atlas_DungeonLocs",
+      "Atlas_OutdoorRaids",
+      "Atlas_Transportation"
+    ],
+    "required": false,
+    "category": "Dungeons"
+  },
+  {
+    "name": "AtlasLoot",
+    "description": "Loot tables of every boss.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "AtlasLoot",
+      "AtlasLoot_BurningCrusade",
+      "AtlasLoot_Crafting",
+      "AtlasLoot_OriginalWoW",
+      "AtlasLoot_WorldEvents",
+      "AtlasLoot_WrathoftheLichKing"
+    ],
+    "required": false,
+    "category": "Dungeons"
+  },
+  {
+    "name": "AtlasLoot Temucraft",
+    "description": "Loot tables of the Temucraft dungeons and raids (Cataclysm and Mists ports, lost lands) in AtlasLoot, made from the server database. Needs AtlasLoot.",
+    "repo": "Temucraft/AtlasLoot_Temucraft",
+    "branch": "main",
+    "folders": [
+      "AtlasLoot_Temucraft"
+    ],
+    "required": false,
+    "category": "Dungeons",
+    "temucraft": true
+  },
+  {
+    "name": "Altoholic",
+    "description": "Everything about your other characters.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Altoholic",
+      "Altoholic_Achievements",
+      "DataStore",
+      "DataStore_Achievements",
+      "DataStore_Auctions",
+      "DataStore_Characters",
+      "DataStore_Containers",
+      "DataStore_Crafts",
+      "DataStore_Currencies",
+      "DataStore_Inventory",
+      "DataStore_Mails",
+      "DataStore_Pets",
+      "DataStore_Quests",
+      "DataStore_Reputations",
+      "DataStore_Skills",
+      "DataStore_Spells",
+      "DataStore_Stats",
+      "DataStore_Talents"
+    ],
+    "required": false,
+    "category": "Everyday"
+  },
+  {
+    "name": "Bartender4",
+    "description": "Move and change your action bars.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Bartender4"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "Omen",
+    "description": "Threat meter.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Omen"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "Recount",
+    "description": "Damage and healing meter with graphs.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Recount"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "Postal",
+    "description": "Better mailbox: open all, quick send.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Postal"
+    ],
+    "required": false,
+    "category": "Everyday",
+    "recommended": true
+  },
+  {
+    "name": "Quartz",
+    "description": "Better cast bars.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Quartz"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "Mik's Scrolling Battle Text",
+    "description": "Scrolling combat text.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "MSBTOptions",
+      "MikScrollingBattleText"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "GearScore",
+    "description": "Gear score of players in tooltips.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "GearScore"
+    ],
+    "required": false,
+    "category": "Tooltips"
+  },
+  {
+    "name": "Decursive",
+    "description": "Remove debuffs from your group with one click.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Decursive"
+    ],
+    "required": false,
+    "category": "Groups"
+  },
+  {
+    "name": "GTFO",
+    "description": "A sound when you stand in something bad.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "GTFO"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "Grid",
+    "description": "Compact raid frames.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Grid"
+    ],
+    "required": false,
+    "category": "Groups"
+  },
+  {
+    "name": "HealBot",
+    "description": "Click-to-heal frames.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "HealBot"
+    ],
+    "required": false,
+    "category": "Groups"
+  },
+  {
+    "name": "XLoot",
+    "description": "Better loot windows.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "XLoot"
+    ],
+    "required": false,
+    "category": "Everyday"
+  },
+  {
+    "name": "Mapster",
+    "description": "World map tweaks.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Mapster"
+    ],
+    "required": false,
+    "category": "Maps"
+  },
+  {
+    "name": "Clique",
+    "description": "Click-casting on unit frames.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Clique"
+    ],
+    "required": false,
+    "category": "Groups"
+  },
+  {
+    "name": "Prat",
+    "description": "Chat improvements.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Prat-3.0",
+      "Prat-3.0_HighCPUUsageModules",
+      "Prat-3.0_Libraries"
+    ],
+    "required": false,
+    "category": "Chat"
+  },
+  {
+    "name": "WIM",
+    "description": "Whispers in instant-messenger windows.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "WIM"
+    ],
+    "required": false,
+    "category": "Chat"
+  },
+  {
+    "name": "Outfitter",
+    "description": "Gear sets and automatic swaps.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Outfitter"
+    ],
+    "required": false,
+    "category": "Everyday"
+  },
+  {
+    "name": "Skillet",
+    "description": "A better profession window.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Skillet"
+    ],
+    "required": false,
+    "category": "Professions"
+  },
+  {
+    "name": "Ackis Recipe List",
+    "description": "Recipes you are missing and where to get them.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "AckisRecipeList"
+    ],
+    "required": false,
+    "category": "Professions"
+  },
+  {
+    "name": "_NPCScan",
+    "description": "Alerts you when a rare spawns nearby.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "_NPCScan"
+    ],
+    "required": false,
+    "category": "Everyday"
+  },
+  {
+    "name": "Overachiever",
+    "description": "Achievement helper.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Overachiever",
+      "Overachiever_Tabs",
+      "Overachiever_Trade"
+    ],
+    "required": false,
+    "category": "Everyday"
+  },
+  {
+    "name": "TidyPlates",
+    "description": "Nameplate overhaul.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "TidyPlates",
+      "TidyPlates_Grey",
+      "TidyPlates_Neon"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "Shadowed Unit Frames",
+    "description": "Unit frames replacement.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "ShadowedUF_Options",
+      "ShadowedUnitFrames"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "PitBull Unit Frames",
+    "description": "Unit frames replacement.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "PitBull4",
+      "PitBull4_Aggro",
+      "PitBull4_Aura",
+      "PitBull4_Background",
+      "PitBull4_BlankSpace",
+      "PitBull4_Border",
+      "PitBull4_CastBar",
+      "PitBull4_CastBarLatency",
+      "PitBull4_CombatFader",
+      "PitBull4_CombatIcon",
+      "PitBull4_CombatText",
+      "PitBull4_ComboPoints",
+      "PitBull4_DogTagTexts",
+      "PitBull4_DruidManaBar",
+      "PitBull4_ExperienceBar",
+      "PitBull4_HappinessIcon",
+      "PitBull4_HealthBar",
+      "PitBull4_HideBlizzard",
+      "PitBull4_Highlight",
+      "PitBull4_HostilityFader",
+      "PitBull4_LeaderIcon",
+      "PitBull4_LuaTexts",
+      "PitBull4_ManaSpark",
+      "PitBull4_MasterLooterIcon",
+      "PitBull4_Portrait",
+      "PitBull4_PowerBar",
+      "PitBull4_PvPIcon",
+      "PitBull4_RaidTargetIcon",
+      "PitBull4_RangeFader",
+      "PitBull4_ReadyCheckIcon",
+      "PitBull4_ReputationBar",
+      "PitBull4_RestIcon",
+      "PitBull4_RoleIcon",
+      "PitBull4_Runes",
+      "PitBull4_Sounds",
+      "PitBull4_ThreatBar",
+      "PitBull4_Totems",
+      "PitBull4_VisualHeal",
+      "PitBull4_VoiceIcon"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "X-Perl",
+    "description": "Unit and raid frames replacement.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "XPerl",
+      "XPerl_ArcaneBar",
+      "XPerl_CustomHighlight",
+      "XPerl_Options",
+      "XPerl_Party",
+      "XPerl_PartyPet",
+      "XPerl_Player",
+      "XPerl_PlayerBuffs",
+      "XPerl_PlayerPet",
+      "XPerl_RaidAdmin",
+      "XPerl_RaidFrames",
+      "XPerl_RaidHelper",
+      "XPerl_RaidMonitor",
+      "XPerl_RaidPets",
+      "XPerl_Target",
+      "XPerl_TargetTarget",
+      "XPerl_Tutorial"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "BugSack",
+    "description": "Collects Lua errors.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "!BugGrabber",
+      "BugSack"
+    ],
+    "required": false,
+    "category": "Development",
+    "default": true
+  },
+  {
+    "name": "MoveAnything",
+    "description": "Move and scale any window.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "MoveAnything"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "SexyMap",
+    "description": "Minimap styling.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "SexyMap"
+    ],
+    "required": false,
+    "category": "Maps"
+  },
+  {
+    "name": "Deadly Boss Mods",
+    "description": "Boss warnings and timers (archive version).",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "DBM-AQ20",
+      "DBM-AQ40",
+      "DBM-BWL",
+      "DBM-BlackTemple",
+      "DBM-BurningCrusade",
+      "DBM-ChamberOfAspects",
+      "DBM-Coliseum",
+      "DBM-Core",
+      "DBM-EyeOfEternity",
+      "DBM-GUI",
+      "DBM-Hyjal",
+      "DBM-Icecrown",
+      "DBM-Karazhan",
+      "DBM-MC",
+      "DBM-Naxx",
+      "DBM-Onyxia",
+      "DBM-Outlands",
+      "DBM-Party-BC",
+      "DBM-Party-WotLK",
+      "DBM-PvP",
+      "DBM-Serpentshrine",
+      "DBM-Sunwell",
+      "DBM-TheEye",
+      "DBM-Ulduar",
+      "DBM-VoA",
+      "DBM-WorldEvents",
+      "DBM-ZG",
+      "DBM-ZulAman"
+    ],
+    "required": false,
+    "category": "Dungeons"
+  },
+  {
+    "name": "Auctioneer",
+    "description": "Auction house addon suite.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Auc-Advanced",
+      "Auc-Filter-Basic",
+      "Auc-ScanData",
+      "Auc-Stat-Histogram",
+      "Auc-Stat-Purchased",
+      "Auc-Stat-Simple",
+      "Auc-Stat-StdDev",
+      "Auc-Stat-iLevel",
+      "Auc-Util-FixAH",
+      "BeanCounter",
+      "Enchantrix",
+      "Enchantrix-Barker",
+      "Informant",
+      "Stubby"
+    ],
+    "required": false,
+    "category": "Auction"
+  },
+  {
+    "name": "Dominos",
+    "description": "Action bars replacement.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Dominos",
+      "Dominos_Cast",
+      "Dominos_Config",
+      "Dominos_Roll",
+      "Dominos_Totems",
+      "Dominos_XP"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "GatherMate",
+    "description": "Remembers herb and ore nodes. Comes with every herb, ore, gas cloud, fishing school and chest spot of the Temucraft world (import it in its options).",
+    "repo": "Temucraft/GatherMate-Temucraft",
+    "branch": "main",
+    "folders": [
+      "GatherMate",
+      "GatherMate_Data"
+    ],
+    "required": false,
+    "category": "Professions",
+    "temucraft": true
+  },
+  {
+    "name": "Gladius",
+    "description": "Arena enemy frames.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Gladius"
+    ],
+    "required": false,
+    "category": "PvP"
+  },
+  {
+    "name": "LoseControl",
+    "description": "Shows crowd control on you.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "LoseControl"
+    ],
+    "required": false,
+    "category": "PvP"
+  },
+  {
+    "name": "WeakAuras",
+    "description": "Custom alerts and timers for buffs, cooldowns and procs (3.3.5 backport). /wa",
+    "repo": "NoM0Re/WeakAuras-WotLK",
+    "branch": "master",
+    "folders": [
+      "WeakAuras",
+      "WeakAurasArchive",
+      "WeakAurasModelPaths",
+      "WeakAurasOptions",
+      "WeakAurasStopMotion",
+      "WeakAurasTemplates"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "Details!",
+    "description": "Damage, healing and everything else in one meter (3.3.5 backport). /details",
+    "repo": "Bunny67/Details-WotLK",
+    "branch": "master",
+    "folders": [],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "OmniCC",
+    "description": "Cooldown numbers on every button and icon.",
+    "repo": "NoM0Re/OmniCC-WotLK",
+    "branch": "main",
+    "folders": [
+      "OmniCC",
+      "OmniCC_Config"
+    ],
+    "required": false,
+    "category": "Interface",
+    "recommended": true
+  },
+  {
+    "name": "What's Training",
+    "description": "Shows which spells your class trainer has for you next, at what level and cost. Made from the Temucraft database, so our own spells are in it.",
+    "repo": "Temucraft/WhatsTraining-Temucraft",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Everyday",
+    "recommended": true,
+    "temucraft": true
+  },
+  {
+    "name": "TellMeWhen",
+    "description": "Icons that light up when cooldowns, buffs or procs are ready.",
+    "repo": "bkader/TellMeWhen_3.3.5",
+    "branch": "main",
+    "folders": [
+      "TellMeWhen"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "Skada Revisited",
+    "description": "Light damage and healing meter (bkader's 3.3.5 version).",
+    "repo": "bkader/Skada-WoTLK",
+    "branch": "main",
+    "folders": [
+      "Skada",
+      "SkadaImprovement",
+      "SkadaStorage"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "Grid2",
+    "description": "Raid frames you can shape any way you like.",
+    "repo": "bkader/Grid2-WoTLK",
+    "branch": "main",
+    "folders": [
+      "Grid2",
+      "Grid2AoeHeals",
+      "Grid2Options"
+    ],
+    "required": false,
+    "category": "Groups"
+  },
+  {
+    "name": "Talented",
+    "description": "A better talent window with saved builds.",
+    "repo": "bkader/Talented_WoTLK",
+    "branch": "main",
+    "folders": [
+      "Talented"
+    ],
+    "required": false,
+    "category": "Everyday",
+    "recommended": true
+  },
+  {
+    "name": "TidyPlates (bkader)",
+    "description": "Nameplates with themes (newer 3.3.5 version).",
+    "repo": "bkader/TidyPlates_WoTLK",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "PlateBuffs",
+    "description": "Buffs and debuffs on nameplates.",
+    "repo": "KhalGH/PlateBuffs-WoTLK",
+    "branch": "main",
+    "folders": [
+      "PlateBuffs"
+    ],
+    "required": false,
+    "category": "PvP"
+  },
+  {
+    "name": "RatingBuster",
+    "description": "Item tooltips show what stats and ratings really give you.",
+    "repo": "Einherjarn/RatingBuster-3.3.5",
+    "branch": "master",
+    "folders": [],
+    "required": false,
+    "category": "Tooltips",
+    "recommended": true
+  },
+  {
+    "name": "Auctionator",
+    "description": "Easy auction house buying and selling.",
+    "repo": "alchem1ster/WotLK-Auctionator",
+    "branch": "main",
+    "folders": [
+      "Auctionator"
+    ],
+    "required": false,
+    "category": "Auction",
+    "recommended": true
+  },
+  {
+    "name": "TradeSkillMaster",
+    "description": "The full TradeSkillMaster suite (4.14 backport): auctions, crafting, mail, bank and accounting.",
+    "repo": "Keoo88/TradeSkillMaster-3.3.5-backport",
+    "branch": "master",
+    "folders": [
+      "TradeSkillMaster",
+      "TradeSkillMaster_Accounting",
+      "TradeSkillMaster_AuctionDB",
+      "TradeSkillMaster_Banking",
+      "TradeSkillMaster_Crafting",
+      "TradeSkillMaster_Mailing",
+      "TradeSkillMaster_Vendoring"
+    ],
+    "required": false,
+    "category": "Auction"
+  },
+  {
+    "name": "MogIt",
+    "description": "Browse and preview gear looks.",
+    "repo": "Skrylas/MogIt-WotLK",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "ClassicNumbers",
+    "description": "Damage numbers in the classic style.",
+    "repo": "NoM0Re/ClassicNumbers-WotLK",
+    "branch": "main",
+    "folders": [
+      "ClassicNumbers"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "SharedMedia",
+    "description": "Extra fonts, bars and sounds for other addons.",
+    "repo": "NoM0Re/SharedMedia",
+    "branch": "main",
+    "folders": [
+      "SharedMediaRetail"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "Pretty Minimap",
+    "description": "A cleaner minimap.",
+    "repo": "s0h2x/pretty_minimap",
+    "branch": "master",
+    "folders": [],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "AdiBags",
+    "description": "Bags sorted into groups automatically.",
+    "repo": "Sattva-108/AdiBags-WoTLK-3.3.5",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Bags"
+  },
+  {
+    "name": "Group Bulletin Board",
+    "description": "Finds group requests from chat and lists them.",
+    "repo": "fondlez/GroupBulletinBoard",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Groups",
+    "recommended": true
+  },
+  {
+    "name": "GladiusEx",
+    "description": "Arena enemy frames.",
+    "repo": "ManneN1/GladiusEx-WotLK",
+    "branch": "master",
+    "folders": [],
+    "required": false,
+    "category": "PvP"
+  },
+  {
+    "name": "TrufiGCD",
+    "description": "Shows the last spells you and others cast.",
+    "repo": "BannZay/TrufiGCD",
+    "branch": "master",
+    "folders": [],
+    "required": false,
+    "category": "PvP"
+  },
+  {
+    "name": "KPack",
+    "description": "Many small quality-of-life tools in one addon.",
+    "repo": "bkader/KPack",
+    "branch": "main",
+    "folders": [
+      "KPack"
+    ],
+    "required": false,
+    "category": "Everyday"
+  },
+  {
+    "name": "xCT+",
+    "description": "Scrolling combat text you can set up.",
+    "repo": "hypopheria2k/xCT_Plus_wotlk",
+    "branch": "master",
+    "folders": [
+      "xCT+"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "PallyPower",
+    "description": "Paladin blessings for the whole group.",
+    "repo": "NoM0Re/PallyPower-Improved-3.3.5",
+    "branch": "main",
+    "folders": [
+      "PallyPower"
+    ],
+    "required": false,
+    "category": "Groups"
+  },
+  {
+    "name": "DressMe",
+    "description": "A bigger dressing room.",
+    "repo": "GetLocalPlayer/DressMe",
+    "branch": "master",
+    "folders": [
+      "DressMe"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "GearScoreLite Reborn",
+    "description": "Gear score on tooltips.",
+    "repo": "Arcitec/GearScoreLite_Reborn",
+    "branch": "main",
+    "folders": [
+      "GearScoreLite"
+    ],
+    "required": false,
+    "category": "Tooltips"
+  },
+  {
+    "name": "Raid Browser",
+    "description": "Finds raids people are forming.",
+    "repo": "Ostoic/RaidBrowser",
+    "branch": "master",
+    "folders": [
+      "RaidBrowser"
+    ],
+    "required": false,
+    "category": "Groups"
+  },
+  {
+    "name": "idTip",
+    "description": "Shows item, spell, NPC, quest, achievement and other IDs on tooltips (Temucraft version, reads custom NPC IDs right). /idtip",
+    "repo": "Temucraft/idTip-Temucraft",
+    "branch": "main",
+    "folders": [
+      "idTip"
+    ],
+    "required": false,
+    "category": "Development",
+    "default": true,
+    "temucraft": true
+  },
+  {
+    "name": "Pawn",
+    "description": "Scores items with stat weights and shows upgrade percentages on tooltips (Pawn 2.8.11 for 3.3.5). /pawn",
+    "repo": "MarkosF/Pawn-WotLK-Fix",
+    "branch": "main",
+    "folders": [
+      "Pawn"
+    ],
+    "required": false,
+    "category": "Tooltips",
+    "recommended": true
+  },
+  {
+    "name": "TomTom",
+    "description": "Waypoint arrow, map and minimap waypoints, coordinates and /way. Questie can send quests to it.",
+    "repo": "dadec666/TomTom-3.3.5a-Modern",
+    "branch": "main",
+    "folders": [
+      "TomTom"
+    ],
+    "required": false,
+    "category": "Maps",
+    "recommended": true
+  },
+  {
+    "name": "Questie Auto TomTom",
+    "description": "Points the TomTom arrow at your next Questie objective or turn-in by itself. Needs Questie and TomTom.",
+    "repo": "SuttonX/QuestieAutoTomTom",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Quests"
+  },
+  {
+    "name": "Compact Raid Frames",
+    "description": "Retail-style raid and party frames with heal prediction and absorbs.",
+    "repo": "JedborgWoW/CompactRaidFrames-3.3.5a",
+    "branch": "main",
+    "folders": [
+      "CompactRaidFrame"
+    ],
+    "required": false,
+    "category": "Groups"
+  },
+  {
+    "name": "InterruptBar",
+    "description": "Shows enemy interrupt and key cooldowns as a bar of icons.",
+    "repo": "wotlk-addons/InterruptBar",
+    "branch": "master",
+    "folders": [],
+    "required": false,
+    "category": "PvP"
+  },
+  {
+    "name": "WeaponSwingTimer",
+    "description": "Melee and ranged swing timers for you and your target, with hunter shot timers.",
+    "repo": "TheSCREWEDSoftware/WeaponSwingTimer-335-ac",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "Temucraft Threat",
+    "description": "Threat bars for your group on your target, with a warning before you pull. Uses the game's own threat numbers. /tthreat",
+    "repo": "Temucraft/TemucraftThreat",
+    "branch": "main",
+    "folders": [
+      "TemucraftThreat"
+    ],
+    "required": false,
+    "category": "Combat",
+    "recommended": true,
+    "temucraft": true
+  },
+  {
+    "name": "Temucraft Loss of Control",
+    "description": "Retail-style alert when you are stunned, feared, silenced, rooted or locked out, with a timer. Knows our own spells. /tloc",
+    "repo": "Temucraft/TemucraftLossOfControl",
+    "branch": "main",
+    "folders": [
+      "TemucraftLossOfControl"
+    ],
+    "required": false,
+    "category": "Combat",
+    "recommended": true,
+    "temucraft": true
+  },
+  {
+    "name": "TurboPlates",
+    "description": "Fast nameplates with castbars, auras, threat, healer and totem icons, quest objectives and execute range (Plater-like, made for 3.3.5).",
+    "repo": "esurm/TurboPlates",
+    "branch": "main",
+    "folders": [],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "Temucraft Heal Prediction",
+    "description": "Incoming heals on the default unit frames: yours, others' and heals over time. Works with Grid, HealBot and other LibHealComm addons. /thp",
+    "repo": "Temucraft/TemucraftHealPrediction",
+    "branch": "main",
+    "folders": [
+      "TemucraftHealPrediction"
+    ],
+    "required": false,
+    "category": "Groups",
+    "recommended": true,
+    "temucraft": true
+  },
+  {
+    "name": "Temucraft Minimap Buttons",
+    "description": "Puts the addon buttons from around the minimap into one grid that opens from a single minimap button. Columns, scale and which buttons stay out. /tmb",
+    "repo": "Temucraft/TemucraftMinimapButtons",
+    "branch": "main",
+    "folders": [
+      "TemucraftMinimapButtons"
+    ],
+    "required": false,
+    "category": "Interface",
+    "temucraft": true,
+    "recommended": true
+  },
+  {
+    "name": "Temucraft NPC Icons",
+    "description": "An icon above innkeepers, flight masters, bankers, barbers and other service NPCs, on their friendly nameplates (like retail's NPC role icons). Size, offset and which roles. /tni",
+    "repo": "Temucraft/TemucraftNpcIcons",
+    "branch": "main",
+    "folders": [
+      "TemucraftNpcIcons"
+    ],
+    "required": false,
+    "category": "Interface",
+    "temucraft": true
+  },
+  {
+    "name": "Temucraft Stats",
+    "description": "All your stats at once in a panel next to the character window, with tooltips that explain each value. Can hide the default stat dropdowns. /tstats",
+    "repo": "Temucraft/TemucraftStats",
+    "branch": "main",
+    "folders": [
+      "TemucraftStats"
+    ],
+    "required": false,
+    "category": "Interface",
+    "temucraft": true
+  },
+  {
+    "name": "Temucraft Glyphs",
+    "description": "A window for your glyphs of look (mod-temucraft-glyphs): arrows step through the looks of each pet and form. /glyphs or .temucraft glyph",
+    "repo": "Temucraft/mod-temucraft-glyphs",
+    "branch": "master",
+    "folders": [
+      "TemucraftGlyphs"
+    ],
+    "path": "client/AddOns",
+    "required": false,
+    "category": "Interface",
+    "temucraft": true
+  },
+  {
+    "name": "Plater (Temucraft)",
+    "description": "Plater nameplates ported to 3.3.5: its own health bars, casts and auras on the target, focus and mouseover plates, scripts and mods. New, needs testing. Needs !TemucraftCompat, which comes with \"Install the addons the server needs\". /plater",
+    "repo": "Temucraft/Plater-Temucraft",
+    "branch": "main",
+    "folders": [
+      "Plater"
+    ],
+    "required": false,
+    "category": "Combat",
+    "temucraft": true
+  },
+  {
+    "name": "Hekili (Temucraft)",
+    "description": "Priority helper: shows the next abilities to use for your class, from Wrath action lists (Hekili for 3.3.5). New, needs testing. Needs !TemucraftCompat, which comes with \"Install the addons the server needs\". /hekili",
+    "repo": "Temucraft/Hekili-Temucraft",
+    "branch": "main",
+    "folders": [
+      "Hekili"
+    ],
+    "required": false,
+    "category": "Combat",
+    "recommended": true,
+    "temucraft": true
+  },
+  {
+    "name": "All Stats",
+    "description": "Shows every stat from the character window dropdowns at once (melee, ranged, spell, defense).",
+    "repo": "Temucraft/AllStats-335",
+    "branch": "main",
+    "folders": [
+      "AllStats"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "Cromulent",
+    "description": "The world map shows each zone's levels, its instances and the fishing skill it needs.",
+    "repo": "Temucraft/Cromulent-335",
+    "branch": "main",
+    "folders": [
+      "Cromulent"
+    ],
+    "required": false,
+    "category": "Maps"
+  },
+  {
+    "name": "ACP",
+    "description": "Addon Control Panel: turn addons on and off in the game, with sets you can save. Opens from the AddOns button.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "ACP"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "Critline",
+    "description": "Remembers your biggest hits and heals and tells you when you beat them.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Critline"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "Doom_CooldownPulse",
+    "description": "Shows a spell's icon in the middle of the screen when its cooldown is over. It starts turned off: tick it in the AddOns list.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Doom_CooldownPulse"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "EavesDrop",
+    "description": "A small combat log window: damage, heals and buffs in a scrolling list.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "EavesDrop"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "EveryQuest",
+    "description": "Lists all quests by zone and marks the ones you have done.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "EveryQuest",
+      "EveryQuest_Battlegrounds",
+      "EveryQuest_Classes",
+      "EveryQuest_Dungeons",
+      "EveryQuest_Eastern_Kingdoms",
+      "EveryQuest_Kalimdor",
+      "EveryQuest_Miscellaneous",
+      "EveryQuest_Northrend",
+      "EveryQuest_Outland",
+      "EveryQuest_Professions",
+      "EveryQuest_Raids",
+      "EveryQuest_World_Events"
+    ],
+    "required": false,
+    "category": "Quests"
+  },
+  {
+    "name": "IceHUD",
+    "description": "Health, mana and target bars around your character in the middle of the screen.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "IceHUD"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "Inline Aura",
+    "description": "Shows your buffs and debuffs, with the time left, on your action buttons.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "InlineAura",
+      "InlineAura_Config"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "Necrosis",
+    "description": "Warlock helper: soul shards, stones, demons and spells on one round button.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "Necrosis"
+    ],
+    "required": false,
+    "category": "Combat"
+  },
+  {
+    "name": "SellJunk",
+    "description": "Sells all your grey items at once at a vendor.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "SellJunk"
+    ],
+    "required": false,
+    "category": "Everyday"
+  },
+  {
+    "name": "SlideBar",
+    "description": "Puts minimap buttons in a bar that slides out from the side of the screen.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "SlideBar"
+    ],
+    "required": false,
+    "category": "Interface"
+  },
+  {
+    "name": "TopFit",
+    "description": "Finds the best gear in your bags for the stats you pick and puts it on.",
+    "repo": "Temucraft/addon-archive",
+    "branch": "master",
+    "folders": [
+      "TopFit"
+    ],
+    "required": false,
+    "category": "Everyday"
+  },
+  {
+    "name": "OmniBar",
+    "description": "Tracks enemy cooldowns in PvP on a bar (OmniBar for 3.3.5, from the tsoukie 3.3.5 backports). /ob",
+    "repo": "Temucraft/OmniBar-335",
+    "branch": "main",
+    "folders": [
+      "OmniBar"
+    ],
+    "required": false,
+    "category": "PvP",
+    "recommended": false,
+    "temucraft": false
+  },
+  {
+    "name": "OmniCD",
+    "description": "Party cooldown tracker: your group's cooldowns (OmniCD for 3.3.5, from the tsoukie 3.3.5 backports). /oc",
+    "repo": "Temucraft/OmniCD-335",
+    "branch": "main",
+    "folders": [
+      "OmniCD"
+    ],
+    "required": false,
+    "category": "PvP",
+    "recommended": false,
+    "temucraft": false
+  }
+]

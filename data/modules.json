@@ -1,0 +1,1311 @@
+{
+ "generated": "2026-11-26",
+ "about": "Made by tools/gen_modules.py from the module and addon folders. Don't edit; edit modules-extra.json.",
+ "nodes": [
+  {
+   "id": "addon:AllStats-335",
+   "name": "AllStats-335",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/AllStats-335",
+   "summary": ""
+  },
+  {
+   "id": "addon:AtlasLoot_Temucraft",
+   "name": "AtlasLoot_Temucraft",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/AtlasLoot_Temucraft",
+   "summary": ""
+  },
+  {
+   "id": "addon:Cromulent-335",
+   "name": "Cromulent-335",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/Cromulent-335",
+   "summary": ""
+  },
+  {
+   "id": "addon:DragonUI-Temucraft",
+   "name": "DragonUI-Temucraft",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/DragonUI-Temucraft",
+   "summary": ""
+  },
+  {
+   "id": "addon:GatherMate-Temucraft",
+   "name": "GatherMate-Temucraft",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/GatherMate-Temucraft",
+   "summary": ""
+  },
+  {
+   "id": "addon:Hekili-Temucraft",
+   "name": "Hekili-Temucraft",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/Hekili-Temucraft",
+   "summary": ""
+  },
+  {
+   "id": "addon:idTip-Temucraft",
+   "name": "idTip-Temucraft",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/idTip-Temucraft",
+   "summary": ""
+  },
+  {
+   "id": "addon:Leatrix_Maps-Temucraft",
+   "name": "Leatrix_Maps-Temucraft",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/Leatrix_Maps-Temucraft",
+   "summary": ""
+  },
+  {
+   "id": "addon:Leatrix_Plus-Temucraft",
+   "name": "Leatrix_Plus-Temucraft",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/Leatrix_Plus-Temucraft",
+   "summary": ""
+  },
+  {
+   "id": "addon:Leatrix_Sounds-Temucraft",
+   "name": "Leatrix_Sounds-Temucraft",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/Leatrix_Sounds-Temucraft",
+   "summary": ""
+  },
+  {
+   "id": "addon:Plater-Temucraft",
+   "name": "Plater-Temucraft",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/Plater-Temucraft",
+   "summary": ""
+  },
+  {
+   "id": "addon:TemucraftCompat",
+   "name": "TemucraftCompat",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/TemucraftCompat",
+   "summary": ""
+  },
+  {
+   "id": "addon:TemucraftHealPrediction",
+   "name": "TemucraftHealPrediction",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/TemucraftHealPrediction",
+   "summary": ""
+  },
+  {
+   "id": "addon:TemucraftLossOfControl",
+   "name": "TemucraftLossOfControl",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/TemucraftLossOfControl",
+   "summary": ""
+  },
+  {
+   "id": "addon:TemucraftMinimapButtons",
+   "name": "TemucraftMinimapButtons",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/TemucraftMinimapButtons",
+   "summary": ""
+  },
+  {
+   "id": "addon:TemucraftNpcIcons",
+   "name": "TemucraftNpcIcons",
+   "kind": "addon",
+   "url": null,
+   "summary": ""
+  },
+  {
+   "id": "addon:TemucraftStats",
+   "name": "TemucraftStats",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/TemucraftStats",
+   "summary": ""
+  },
+  {
+   "id": "addon:TemucraftThreat",
+   "name": "TemucraftThreat",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/TemucraftThreat",
+   "summary": ""
+  },
+  {
+   "id": "addon:WhatsTraining-Temucraft",
+   "name": "WhatsTraining-Temucraft",
+   "kind": "addon",
+   "url": "https://github.com/Temucraft/WhatsTraining-Temucraft",
+   "summary": ""
+  },
+  {
+   "id": "launcher",
+   "name": "Temucraft Launcher",
+   "kind": "client",
+   "url": "https://github.com/Temucraft/temucraft-launcher",
+   "summary": "",
+   "version": "1.5.2"
+  },
+  {
+   "id": "mod-chat-transmitter",
+   "name": "mod-chat-transmitter",
+   "kind": "fork",
+   "url": "https://github.com/Temucraft/mod-chat-transmitter",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-combo-points",
+   "name": "mod-combo-points",
+   "kind": "ryan",
+   "url": "https://github.com/TheSCREWEDSoftware/mod-combo-points",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-dynamic-scaling",
+   "name": "mod-dynamic-scaling",
+   "kind": "ryan",
+   "url": "https://github.com/TheSCREWEDSoftware/mod-dynamic-scaling",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-individual-progression",
+   "name": "mod-individual-progression",
+   "kind": "fork",
+   "url": "https://github.com/Temucraft/mod-individual-progression",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-playerbots",
+   "name": "mod-playerbots",
+   "kind": "fork",
+   "url": "https://github.com/Temucraft/mod-playerbots",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-ryans-debug",
+   "name": "mod-ryans-debug",
+   "kind": "ryan",
+   "url": "https://github.com/TheSCREWEDSoftware/mod-ryans-debug",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft",
+   "name": "mod-temucraft",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft",
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-account-wide",
+   "name": "mod-temucraft-account-wide",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-account-wide",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-aoe-loot",
+   "name": "mod-temucraft-aoe-loot",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-aoe-loot",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-auto-learn",
+   "name": "mod-temucraft-auto-learn",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-auto-learn",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-camping",
+   "name": "mod-temucraft-camping",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-camping",
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-challenges",
+   "name": "mod-temucraft-challenges",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-challenges",
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-checkpoints",
+   "name": "mod-temucraft-checkpoints",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-checkpoints",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-classes",
+   "name": "mod-temucraft-classes",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-classes",
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-client-version",
+   "name": "mod-temucraft-client-version",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-client-version",
+   "summary": "",
+   "client": true,
+   "version": "1.6.0"
+  },
+  {
+   "id": "mod-temucraft-costumes",
+   "name": "mod-temucraft-costumes",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-costumes",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-courier",
+   "name": "mod-temucraft-courier",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-courier",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-crazy",
+   "name": "mod-temucraft-crazy",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-crazy",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-creatures",
+   "name": "mod-temucraft-creatures",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-creatures",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-day-cycle",
+   "name": "mod-temucraft-day-cycle",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-day-cycle",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-dungeon-tokens",
+   "name": "mod-temucraft-dungeon-tokens",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-dungeon-tokens",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-events",
+   "name": "mod-temucraft-events",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-events",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-expeditions",
+   "name": "mod-temucraft-expeditions",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-expeditions",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-first-mount",
+   "name": "mod-temucraft-first-mount",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-first-mount",
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-followers",
+   "name": "mod-temucraft-followers",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-followers",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-gear",
+   "name": "mod-temucraft-gear",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-gear",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-glyphs",
+   "name": "mod-temucraft-glyphs",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-glyphs",
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-guild",
+   "name": "mod-temucraft-guild",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-guild",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-guild-perks",
+   "name": "mod-temucraft-guild-perks",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-guild-perks",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-housing",
+   "name": "mod-temucraft-housing",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-housing",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-instances",
+   "name": "mod-temucraft-instances",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-instances",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-issues",
+   "name": "mod-temucraft-issues",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-issues",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-journal",
+   "name": "mod-temucraft-journal",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-journal",
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-kinship-vault",
+   "name": "mod-temucraft-kinship-vault",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-kinship-vault",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-legacy",
+   "name": "mod-temucraft-legacy",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-legacy",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-library",
+   "name": "mod-temucraft-library",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-library",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-loadouts",
+   "name": "mod-temucraft-loadouts",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-loadouts",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-lostlands",
+   "name": "mod-temucraft-lostlands",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-lostlands",
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-merchants",
+   "name": "mod-temucraft-merchants",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-merchants",
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-models",
+   "name": "mod-temucraft-models",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-models",
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-player-settings",
+   "name": "mod-temucraft-player-settings",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-player-settings",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-professions",
+   "name": "mod-temucraft-professions",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-professions",
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-ptr",
+   "name": "mod-temucraft-ptr",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-ptr",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-realm-first",
+   "name": "mod-temucraft-realm-first",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-realm-first",
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-renown",
+   "name": "mod-temucraft-renown",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-renown",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-revives",
+   "name": "mod-temucraft-revives",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-revives",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-rogue-disguise",
+   "name": "mod-temucraft-rogue-disguise",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-rogue-disguise",
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-rotation",
+   "name": "mod-temucraft-rotation",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-rotation",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-scenarios",
+   "name": "mod-temucraft-scenarios",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-scenarios",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-seasons",
+   "name": "mod-temucraft-seasons",
+   "kind": "temucraft",
+   "url": null,
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-set-bonuses",
+   "name": "mod-temucraft-set-bonuses",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-set-bonuses",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-shop",
+   "name": "mod-temucraft-shop",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-shop",
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-starting-zone",
+   "name": "mod-temucraft-starting-zone",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-starting-zone",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-threat",
+   "name": "mod-temucraft-threat",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-threat",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-titles",
+   "name": "mod-temucraft-titles",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-titles",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-travel",
+   "name": "mod-temucraft-travel",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-travel",
+   "summary": "",
+   "client": true
+  },
+  {
+   "id": "mod-temucraft-two-forms",
+   "name": "mod-temucraft-two-forms",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-two-forms",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-world",
+   "name": "mod-temucraft-world",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-world",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-temucraft-zone-access",
+   "name": "mod-temucraft-zone-access",
+   "kind": "temucraft",
+   "url": "https://github.com/Temucraft/mod-temucraft-zone-access",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-transmog",
+   "name": "mod-transmog",
+   "kind": "fork",
+   "url": "https://github.com/Temucraft/mod-transmog",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "mod-worgoblin-high-elf",
+   "name": "mod-worgoblin-high-elf",
+   "kind": "fork",
+   "url": "https://github.com/Temucraft/mod-worgoblin-high-elf",
+   "summary": "",
+   "client": false
+  },
+  {
+   "id": "TemucraftCrash",
+   "name": "TemucraftCrash",
+   "kind": "client",
+   "url": "https://github.com/Temucraft/TemucraftCrash",
+   "summary": ""
+  }
+ ],
+ "edges": [
+  {
+   "from": "addon:Hekili-Temucraft",
+   "to": "addon:TemucraftCompat",
+   "type": "needs",
+   "why": "its .toc needs !TemucraftCompat"
+  },
+  {
+   "from": "addon:Hekili-Temucraft",
+   "to": "mod-temucraft-rotation",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "addon:Leatrix_Maps-Temucraft",
+   "to": "addon:TemucraftCompat",
+   "type": "needs",
+   "why": "its .toc needs !TemucraftCompat"
+  },
+  {
+   "from": "addon:Leatrix_Plus-Temucraft",
+   "to": "addon:TemucraftCompat",
+   "type": "needs",
+   "why": "its .toc needs !TemucraftCompat"
+  },
+  {
+   "from": "addon:Leatrix_Sounds-Temucraft",
+   "to": "addon:TemucraftCompat",
+   "type": "needs",
+   "why": "its .toc needs !TemucraftCompat"
+  },
+  {
+   "from": "addon:Plater-Temucraft",
+   "to": "addon:TemucraftCompat",
+   "type": "needs",
+   "why": "its .toc needs !TemucraftCompat"
+  },
+  {
+   "from": "mod-chat-transmitter",
+   "to": "mod-temucraft-expeditions",
+   "type": "needs",
+   "why": "its README mentions it; its settings file mentions it; uses its table mod_temucraft_expedition_progress"
+  },
+  {
+   "from": "mod-dynamic-scaling",
+   "to": "mod-playerbots",
+   "type": "works",
+   "why": "its settings file mentions it"
+  },
+  {
+   "from": "mod-individual-progression",
+   "to": "mod-temucraft",
+   "type": "works",
+   "why": "its README mentions it; its settings file mentions it"
+  },
+  {
+   "from": "mod-individual-progression",
+   "to": "mod-temucraft-first-mount",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-individual-progression",
+   "to": "mod-worgoblin-high-elf",
+   "type": "works",
+   "why": "its settings file mentions it"
+  },
+  {
+   "from": "mod-playerbots",
+   "to": "mod-individual-progression",
+   "type": "works",
+   "why": "its settings file mentions it"
+  },
+  {
+   "from": "mod-ryans-debug",
+   "to": "mod-temucraft-zone-access",
+   "type": "works",
+   "why": "its settings file mentions it; reads its setting Temucraft.ZoneAccess.*"
+  },
+  {
+   "from": "mod-temucraft",
+   "to": "mod-individual-progression",
+   "type": "works",
+   "why": "its settings file mentions it"
+  },
+  {
+   "from": "mod-temucraft",
+   "to": "mod-playerbots",
+   "type": "works",
+   "why": "its settings file mentions it"
+  },
+  {
+   "from": "mod-temucraft",
+   "to": "mod-ryans-debug",
+   "type": "works",
+   "why": "its settings file mentions it; reads its setting RyansDebug.GpsGoXyz.*"
+  },
+  {
+   "from": "mod-temucraft",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "its settings file mentions it"
+  },
+  {
+   "from": "mod-temucraft",
+   "to": "mod-temucraft-player-settings",
+   "type": "works",
+   "why": "its README mentions it; its settings file mentions it; reads the choices players make in its window"
+  },
+  {
+   "from": "mod-temucraft",
+   "to": "mod-temucraft-shop",
+   "type": "works",
+   "why": "its README mentions it; its settings file mentions it"
+  },
+  {
+   "from": "mod-temucraft",
+   "to": "mod-transmog",
+   "type": "works",
+   "why": "its settings file mentions it"
+  },
+  {
+   "from": "mod-temucraft",
+   "to": "mod-worgoblin-high-elf",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-account-wide",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "its README mentions it; talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-account-wide",
+   "to": "mod-temucraft-travel",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-auto-learn",
+   "to": "mod-temucraft-account-wide",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-auto-learn",
+   "to": "mod-temucraft-classes",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-auto-learn",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "its README mentions it; talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-challenges",
+   "to": "mod-temucraft-lostlands",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-classes",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "its settings file mentions it; talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-classes",
+   "to": "mod-temucraft-player-settings",
+   "type": "works",
+   "why": "reads the choices players make in its window"
+  },
+  {
+   "from": "mod-temucraft-classes",
+   "to": "mod-temucraft-threat",
+   "type": "works",
+   "why": "its settings file mentions it"
+  },
+  {
+   "from": "mod-temucraft-classes",
+   "to": "mod-worgoblin-high-elf",
+   "type": "works",
+   "why": "its README mentions it; reads its setting Worgoblin.StartingPet.*"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-playerbots",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-account-wide",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-auto-learn",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-camping",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-classes",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-costumes",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-expeditions",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-followers",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-guild",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-guild-perks",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-instances",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-issues",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-journal",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-loadouts",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-lostlands",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-player-settings",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-professions",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-realm-first",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-renown",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-rogue-disguise",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-shop",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-travel",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-temucraft-world",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-client-version",
+   "to": "mod-transmog",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-costumes",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "its README mentions it; talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-courier",
+   "to": "mod-temucraft-shop",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-courier",
+   "to": "mod-transmog",
+   "type": "needs",
+   "why": "its README says it needs it"
+  },
+  {
+   "from": "mod-temucraft-crazy",
+   "to": "mod-temucraft-world",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-expeditions",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "its README mentions it; talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-expeditions",
+   "to": "mod-temucraft-followers",
+   "type": "works",
+   "why": "its README mentions it; its settings file mentions it"
+  },
+  {
+   "from": "mod-temucraft-expeditions",
+   "to": "mod-temucraft-player-settings",
+   "type": "works",
+   "why": "its README mentions it; reads the choices players make in its window"
+  },
+  {
+   "from": "mod-temucraft-first-mount",
+   "to": "mod-worgoblin-high-elf",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-followers",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "its README mentions it; talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-followers",
+   "to": "mod-temucraft-expeditions",
+   "type": "needs",
+   "why": "its README says it needs it; its settings file mentions it"
+  },
+  {
+   "from": "mod-temucraft-glyphs",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-glyphs",
+   "to": "mod-temucraft-costumes",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-glyphs",
+   "to": "mod-temucraft-shop",
+   "type": "needs",
+   "why": "its README mentions it; its settings file mentions it; uses its table mod_temucraft_shop_form_glyph"
+  },
+  {
+   "from": "mod-temucraft-guild",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "its README mentions it; talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-guild",
+   "to": "mod-temucraft-guild-perks",
+   "type": "needs",
+   "why": "its README mentions it; uses its table mod_temucraft_guild_perk_state; uses its table mod_temucraft_guild_perk"
+  },
+  {
+   "from": "mod-temucraft-guild-perks",
+   "to": "mod-temucraft-auto-learn",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-guild-perks",
+   "to": "mod-temucraft-travel",
+   "type": "needs",
+   "why": "its README says it needs it; its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-housing",
+   "to": "mod-temucraft-player-settings",
+   "type": "works",
+   "why": "its README mentions it; reads the choices players make in its window"
+  },
+  {
+   "from": "mod-temucraft-instances",
+   "to": "mod-temucraft-world",
+   "type": "needs",
+   "why": "its README says it needs it; its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-issues",
+   "to": "mod-chat-transmitter",
+   "type": "needs",
+   "why": "its README mentions it; its settings file mentions it; uses its table chat_transmitter_event_queue"
+  },
+  {
+   "from": "mod-temucraft-issues",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "its README mentions it; talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-issues",
+   "to": "mod-temucraft-ptr",
+   "type": "works",
+   "why": "its README mentions it; its settings file mentions it; reads its setting Temucraft.PTR.*"
+  },
+  {
+   "from": "mod-temucraft-kinship-vault",
+   "to": "mod-temucraft-courier",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-legacy",
+   "to": "mod-temucraft-travel",
+   "type": "works",
+   "why": "its README mentions it; hands it a flight speed bonus"
+  },
+  {
+   "from": "mod-temucraft-loadouts",
+   "to": "mod-playerbots",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-loadouts",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "its README mentions it; talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-loadouts",
+   "to": "mod-temucraft-shop",
+   "type": "works",
+   "why": "its README mentions it; its settings file mentions it"
+  },
+  {
+   "from": "mod-temucraft-lostlands",
+   "to": "mod-temucraft-player-settings",
+   "type": "works",
+   "why": "reads the choices players make in its window"
+  },
+  {
+   "from": "mod-temucraft-lostlands",
+   "to": "mod-temucraft-shop",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-player-settings",
+   "to": "mod-temucraft",
+   "type": "works",
+   "why": "its README mentions it; its settings file mentions it"
+  },
+  {
+   "from": "mod-temucraft-player-settings",
+   "to": "mod-temucraft-classes",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-professions",
+   "to": "mod-temucraft-classes",
+   "type": "works",
+   "why": "its README mentions it; its settings file mentions it"
+  },
+  {
+   "from": "mod-temucraft-professions",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-ptr",
+   "to": "mod-temucraft-issues",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-realm-first",
+   "to": "mod-playerbots",
+   "type": "works",
+   "why": "its README mentions it; its settings file mentions it"
+  },
+  {
+   "from": "mod-temucraft-realm-first",
+   "to": "mod-temucraft-zone-access",
+   "type": "works",
+   "why": "its README mentions it; its settings file mentions it; reads its setting Temucraft.ZoneAccess.*"
+  },
+  {
+   "from": "mod-temucraft-renown",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "its README mentions it; talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-rogue-disguise",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "its README mentions it; talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-rotation",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-scenarios",
+   "to": "mod-temucraft-world",
+   "type": "needs",
+   "why": "its README mentions it; its README says it needs it"
+  },
+  {
+   "from": "mod-temucraft-shop",
+   "to": "mod-temucraft-courier",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-shop",
+   "to": "mod-temucraft-lostlands",
+   "type": "needs",
+   "why": "its README says it needs it"
+  },
+  {
+   "from": "mod-temucraft-shop",
+   "to": "mod-temucraft-travel",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-starting-zone",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "its README mentions it; talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-starting-zone",
+   "to": "mod-temucraft-player-settings",
+   "type": "works",
+   "why": "its README mentions it; reads the choices players make in its window"
+  },
+  {
+   "from": "mod-temucraft-threat",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "its README mentions it; talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-travel",
+   "to": "mod-temucraft",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-travel",
+   "to": "mod-temucraft-account-wide",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-travel",
+   "to": "mod-temucraft-client-version",
+   "type": "works",
+   "why": "talks to the Temucraft client's windows"
+  },
+  {
+   "from": "mod-temucraft-travel",
+   "to": "mod-temucraft-legacy",
+   "type": "works",
+   "why": "its settings file mentions it"
+  },
+  {
+   "from": "mod-temucraft-travel",
+   "to": "mod-temucraft-player-settings",
+   "type": "works",
+   "why": "reads the choices players make in its window"
+  },
+  {
+   "from": "mod-temucraft-two-forms",
+   "to": "mod-worgoblin-high-elf",
+   "type": "works",
+   "why": "its README mentions it; its settings file mentions it"
+  },
+  {
+   "from": "mod-temucraft-world",
+   "to": "mod-temucraft-instances",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-temucraft-zone-access",
+   "to": "mod-ryans-debug",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-worgoblin-high-elf",
+   "to": "mod-individual-progression",
+   "type": "works",
+   "why": "its README mentions it"
+  },
+  {
+   "from": "mod-worgoblin-high-elf",
+   "to": "mod-playerbots",
+   "type": "needs",
+   "why": "its README says it needs it; its README mentions it"
+  }
+ ]
+}

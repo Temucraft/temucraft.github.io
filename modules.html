@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temucraft modules</title><meta name="description" content="Every Temucraft module, addon and client piece, what each one does, and which ones need or work with each other.">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"></head><body>
+<header><nav><a class="brand" href="index.html">Temu<span>craft</span></a><a class="link" href="index.html">Home</a><a class="link on" href="modules.html">Modules</a><a class="link" href="addons.html">Addons</a><a class="link" href="https://github.com/Temucraft">GitHub</a></nav></header>
+<main class="wide">
+<h2>How the modules fit together</h2>
+<p>Every server module, the client pieces and the Temucraft addons. Hover a box to see what it does and what it needs. Click it to see only its links (click again or press Esc to go back). The same list, as plain text, is <a href="#list-view">below the map</a>.</p>
+<div class="legend" aria-hidden="true">
+<span><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="var(--gold)" stroke-width="2"/><path d="M36,1 L44,5 L36,9 Z" fill="var(--gold)"/></svg>needs (won't work without it)</span>
+<span><svg width="40" height="10"><line x1="0" y1="5" x2="40" y2="5" stroke="var(--blue)" stroke-width="2" stroke-dasharray="5 4"/></svg>works with (better together, not needed)</span>
+<span><i class="sw k-temucraft"></i>Temucraft</span><span><i class="sw k-ryan"></i>Ryan's own</span><span><i class="sw k-fork"></i>made by others</span><span><i class="sw k-client"></i>client and addons</span>
+</div>
+<div class="tools"><input type="search" id="q" placeholder="Search modules..." aria-label="Search modules"><span class="count" id="count" aria-live="polite"></span></div>
+<p id="status" class="empty" hidden></p>
+<noscript><p class="empty">The map and the list need JavaScript. Every module is also on <a href="https://github.com/Temucraft">GitHub</a>.</p></noscript>
+<div id="map">
+<svg id="links" aria-hidden="true"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z"/></marker></defs></svg>
+<div id="tip" role="tooltip" hidden></div>
+</div>
+
+<h2 id="list-view">The list</h2>
+<p>The same as the map: each piece with what it needs, what needs it and what it works with.</p>
+<div id="list"></div>
+</main>
+<footer>The links come from the code and READMEs of every module (<code>tools/gen_modules.py</code> makes <code>data/modules.json</code>), with my own notes on top in <code>data/modules-extra.json</code>. Made <span id="generated">recently</span>.</footer>
+<script src="modules.js"></script>
+</body></html>
